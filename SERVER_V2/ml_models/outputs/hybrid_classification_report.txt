@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+      Normal       0.96      0.95      0.95    169805
+ Overheating       0.33      0.16      0.21      2511
+ Overvoltage       0.17      0.30      0.22      2538
+Undervoltage       0.25      0.33      0.28      2604
+ Overcurrent       0.31      0.21      0.25      2511
+
+    accuracy                           0.91    179969
+   macro avg       0.40      0.39      0.38    179969
+weighted avg       0.92      0.91      0.91    179969

@@ -1,0 +1,32 @@
+{
+  "window_size": 48,
+  "prediction_horizon": 6,
+  "feature_columns": [
+    "voltage",
+    "current",
+    "temperature",
+    "soc",
+    "resistance"
+  ],
+  "n_features": 72,
+  "confidence_gate": 0.55,
+  "classes": [
+    "Normal",
+    "Overheating",
+    "Overvoltage",
+    "Undervoltage",
+    "Overcurrent"
+  ],
+  "fault_classes": [
+    "Overcurrent",
+    "Overheating",
+    "Overvoltage",
+    "Undervoltage"
+  ],
+  "xgb_best_iteration": 599,
+  "if_score_min": -0.3110339949725985,
+  "if_score_max": 0.14608711596775437,
+  "anomaly_model": "IsolationForest",
+  "if_n_estimators": 200,
+  "if_contamination": 0.056
+}

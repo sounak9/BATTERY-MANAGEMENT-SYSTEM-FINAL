@@ -1,0 +1,6 @@
+,Normal,Overheating,Overvoltage,Undervoltage,Overcurrent
+Normal,161574,758,3618,2663,1192
+Overheating,2106,399,0,0,6
+Overvoltage,1776,10,752,0,0
+Undervoltage,1736,0,0,868,0
+Overcurrent,1933,48,0,0,530
